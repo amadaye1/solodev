@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo Dev | Contact</title>
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <script src="assets/js/contact.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">SOLO<span>.DEV</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Mes Projets</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="a-propos.html">À Propos</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1 class="section-title">Parlons de Votre <span>Projet</span></h1>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 50px;">Basé à Tours - Réponse sous 24h</p>
+            
+            <div class="contact-layout">
+                <!-- Formulaire -->
+                <form class="contact-form" method="POST" action="https://formspree.io/f/VOTRE_ID_ICI">
+                    <h3>Envoyez-moi un Message</h3>
+                    <div class="form-row">
+                        <input type="text" name="nom" placeholder="Votre Nom" required>
+                        <input type="email" name="email" placeholder="Votre Email" required>
+                    </div>
+                    <input type="text" name="entreprise" placeholder="Votre Entreprise / Domaine" required>
+                    <textarea name="message" placeholder="Décrivez votre projet... Quel type de site ? Votre budget ? Vos délais ?" rows="6" required></textarea>
+                    <button type="submit" class="btn btn-primary">Envoyer Ma Demande</button>
+                </form>
+
+                <!-- Infos de Contact + FAQ -->
+                <div class="contact-info-faq">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h3>Mes Coordonnées</h3>
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <p><strong>Localisation</strong></p>
+                                <p>Tours, Indre-et-Loire (37)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div>
+                                <p><strong>Email</strong></p>
+                                <p><a href="mailto:contact@solodev.fr">contact@solodev.fr</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📱</div>
+                            <div>
+                                <p><strong>Téléphone</strong></p>
+                                <p><a href="tel:+33612345678">+33 6 12 34 56 78</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">⏱️</div>
+                            <div>
+                                <p><strong>Délai de Réponse</strong></p>
+                                <p>24h maximum</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Accordéon -->
+                    <div class="faq-container">
+                        <h3>Questions Fréquentes</h3>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">Combien de temps prend un projet ? <span>+</span></div>
+                            <div class="faq-answer"><p>Un site vitrine (Professionnel) prend généralement 3-4 semaines après validation du cahier des charges. Une page unique (Débutant) : 1-2 semaines. Les projets sur mesure dépendent de la complexité.</p></div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">Proposez-vous la maintenance ? <span>+</span></div>
+                            <div class="faq-answer"><p>Oui ! Chaque forfait inclut une période de support et de corrections gratuites (1-6 mois selon le plan). Après cela, je propose des forfaits de maintenance optionnels.</p></div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">Puis-je modifier mon site après sa livraison ? <span>+</span></div>
+                            <div class="faq-answer"><p>Absolument. Je vous formerai à l'utilisation de votre site et reste disponible pour des modifications simples pendant la période d'assistance incluse.</p></div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">Comment fonctionne le paiement ? <span>+</span></div>
+                            <div class="faq-answer"><p>50% à la signature du devis, 50% à la livraison. Je propose plusieurs moyens de paiement : virement bancaire, chèque ou carte. Pas de frais cachés.</p></div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">Mon site sera-t-il visible sur Google ? <span>+</span></div>
+                            <div class="faq-answer"><p>Oui ! Je optimise chaque site pour le SEO local (mots-clés, méta-tags, structure HTML). Votre site commencera à remonter dans les résultats de recherche après 2-3 mois.</p></div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">Qu'est-ce que l'hébergement inclus ? <span>+</span></div>
+                            <div class="faq-answer"><p>L'hébergement 1 an inclus signifie que votre site est hébergé sur des serveurs fiables et sécurisés. Après 1 an, l'hébergement coûte environ 100€/an (très abordable).</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Solo Dev. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

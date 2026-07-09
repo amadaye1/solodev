@@ -1,0 +1,171 @@
+/* ==========================================
+   VARIABLES & DESIGN SYSTEM (SOLO LEVELING)
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-dark: #0A0A0A;                /* Noir abyssal */
+    --bg-darker: #18171D;              /* Ombre profonde */
+    --bg-card: #1F1F1F;                /* Cartes et surfaces */
+    --bg-card-soft: #2A2A2A;           /* Surfaces secondaires */
+    --text-white: #E5E5E5;             /* Texte principal */
+    --text-muted: #D1D5DB;             /* Texte secondaire */
+    --accent-primary: #463671;         /* Violet monarch */
+    --accent-primary-soft: #5B4B8C;    /* Violet monarch clair */
+    --accent-highlight: #8B5CF6;       /* Violet électrique */
+    --accent-highlight-soft: #A78BFA;  /* Violet pastel */
+    --accent-blue: #0A1543;            /* Bleu sombre */
+    --accent-blue-soft: #19327F;       /* Bleu profond */
+    --accent-danger: #9F1239;          /* Rouge sang */
+    --accent-danger-bright: #EF4444;   /* Rouge vif */
+    --system-gray: #2A2A2A;            /* Bordures et séparateurs */
+    --font-system: 'Oswald', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    background-image:
+        radial-gradient(at 10% 10%, rgba(139, 92, 246, 0.08) 0px, transparent 40%),
+        radial-gradient(at 90% 90%, rgba(10, 21, 67, 0.08) 0px, transparent 35%);
+    background-attachment: fixed;
+}
+
+body {
+    padding-top: 80px; /* Pour éviter que le contenu passe sous le header fixe */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================
+   COMPOSANTS COMMUNS (HEADER & FOOTER)
+   ========================================== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(10, 10, 15, 0.93);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(91, 75, 140, 0.2);
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-family: var(--font-system);
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: var(--text-white);
+}
+
+.logo span {
+    color: var(--accent-highlight);
+    text-shadow: 0 0 12px rgba(139, 92, 246, 0.6);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--text-white);
+    text-shadow: 0 0 8px var(--accent-highlight);
+}
+
+/* BOUTONS STYLE */
+.btn {
+    font-family: var(--font-system);
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 4px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-highlight));
+    color: white;
+    border: none;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.45);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--accent-blue-soft);
+    border: 1px solid var(--accent-blue-soft);
+}
+
+.btn-secondary:hover {
+    background: rgba(25, 50, 127, 0.16);
+    box-shadow: 0 0 15px rgba(25, 50, 127, 0.25);
+}
+
+/* SECTION STRUCTURES */
+section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.section-title {
+    font-family: var(--font-system);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.section-title span {
+    background: linear-gradient(to right, var(--accent-highlight), var(--accent-primary-soft));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid rgba(91, 75, 140, 0.18);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
